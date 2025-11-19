@@ -155,3 +155,5 @@ Para dúvidas ou sugestões, abra uma issue no repositório.
 ---
 
 **Aproveite e crie apresentações incríveis com IA! 🚀**
+
+ 
